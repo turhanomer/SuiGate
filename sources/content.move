@@ -24,7 +24,7 @@ module suigate::content{
       description,
       blob_id,
       price,
-      creator: ctx.Sender()
+      creator: ctx.sender()
     }
   } 
 }
